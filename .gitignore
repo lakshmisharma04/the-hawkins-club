@@ -1,0 +1,13 @@
+﻿.env
+.env.*
+!.env.example
+node_modules/
+dist/
+dist-ssr/
+*.log
+*.local
+.secrets/
+.vscode/
+.idea/
+.DS_Store
+/the-hawkins-club/
